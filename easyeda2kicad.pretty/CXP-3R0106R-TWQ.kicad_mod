@@ -1,0 +1,37 @@
+(module CXP-3R0106R-TWQ (layer F.Cu) (tedit 5DC5F6A4) 
+ (attr through_hole)
+  
+  ; Reference and value text
+  (fp_text reference "REF**" (at 0 -5.00) (layer F.SilkS)
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (fp_text value "CXP-3R0106R-TWQ" (at 0 5.00) (layer F.Fab)
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  
+  ; Silkscreen circle for capacitor can
+  (fp_circle (center 0 0) (end 5 0) (layer F.SilkS) (width 0.15))
+  (fp_circle (center 0 0) (end 5.1 0) (layer F.CrtYd) (width 0.05))
+  (fp_circle (center 0 0) (end 5 0) (layer F.Fab) (width 0.1))
+  
+  ; Pin 1 marker (negative)
+  (fp_line (start -5 -5) (end -3 -5) (layer F.SilkS) (width 0.15))
+  (fp_line (start -5 -5) (end -5 -3) (layer F.SilkS) (width 0.15))
+  
+  ; Pads
+  (pad 1 thru_hole circle (at -2.65 0 0) (size 1.8 1.8) (drill 0.8)
+    (layers *.Cu *.Mask)
+    (pintype passive)
+  )
+  (pad 2 thru_hole circle (at 2.65 0 0) (size 1.8 1.8) (drill 0.8)
+    (layers *.Cu *.Mask)
+    (pintype passive)
+  )
+  
+  ; Optional 3D model placeholder
+  (model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/CXP-3R0106R-TWQ.wrl"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
+)
